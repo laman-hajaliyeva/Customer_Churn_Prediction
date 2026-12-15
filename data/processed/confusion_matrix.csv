@@ -1,0 +1,5 @@
+Outcome,Result,Customers
+Left and flagged (caught),Correct,267
+Left but not flagged (missed),Wrong,107
+Stayed but flagged (false alarm),Wrong,222
+Stayed and not flagged (correct),Correct,813
